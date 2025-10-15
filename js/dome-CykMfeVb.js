@@ -1,0 +1,1 @@
+import{b1 as e}from"./bootstrap-C5B3eAPN.js";import{ae as o,af as r}from"../jse/index-index-Bf8UT10l.js";const c={};function t(a,n){return o(),r("div")}const _=e(c,[["render",t]]);export{_ as default};

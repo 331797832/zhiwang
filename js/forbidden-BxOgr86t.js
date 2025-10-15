@@ -1,0 +1,1 @@
+import{_ as a}from"./fallback.vue_vue_type_script_setup_true_lang-DX8EHPr0.js";import{ad as e,ae as o,ao as r,a3 as t}from"../jse/index-index-Bf8UT10l.js";import"./bootstrap-C5B3eAPN.js";import"./rotate-cw-J06oL2Iw.js";const i=e({name:"Fallback403Demo",__name:"forbidden",setup(n){return(s,m)=>(o(),r(t(a),{status:"403"}))}});export{i as default};

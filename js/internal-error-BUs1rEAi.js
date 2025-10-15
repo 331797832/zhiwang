@@ -1,0 +1,1 @@
+import{_ as a}from"./fallback.vue_vue_type_script_setup_true_lang-DX8EHPr0.js";import{ad as e,ae as r,ao as o,a3 as t}from"../jse/index-index-Bf8UT10l.js";import"./bootstrap-C5B3eAPN.js";import"./rotate-cw-J06oL2Iw.js";const f=e({name:"Fallback500Demo",__name:"internal-error",setup(n){return(s,m)=>(r(),o(t(a),{status:"500"}))}});export{f as default};
